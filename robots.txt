@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://seongdongprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:554ceb0bb16ff9bdba39061374b3bb0eb3c6439c713c41ff7085dc884eb1c204:h3eFpSw+Zii7FXTJQZjnsQ==
